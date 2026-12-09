@@ -52,5 +52,12 @@
       "Great work! You have successfully fixed the attendance system!"
     ],
     "status": "Completed"
+  },
+  {
+    "exercise_name": "log-and-order",
+    "started_at": 1796828221.887641,
+    "completed_at": 1796828223.342533,
+    "comments": [],
+    "status": "Completed"
   }
 ]
